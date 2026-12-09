@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 240" role="img" aria-label="Cadência">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#9de3c8"/><stop offset="1" stop-color="#fbb98c"/></linearGradient></defs>
+<rect width="920" height="240" rx="30" fill="#122629"/>
+<rect x="32" y="48" width="144" height="144" rx="38" fill="#21453e"/>
+<path d="M51 121h20l13-33 19 72 20-87 16 48h20" fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+<text x="216" y="145" fill="#eff8f2" font-family="Arial,sans-serif" font-size="84" font-weight="700" letter-spacing="-4">cadência<tspan fill="#fbb98c">.</tspan></text>
+<text x="221" y="181" fill="#a7ccbc" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="8">VOICE STUDIO</text>
+</svg>
